@@ -1,0 +1,13 @@
+{
+  "name": "caveman-commit",
+  "version": "0.1.0",
+  "description": "Write git commit messages in caveman speak while preserving real semantic content (file paths, identifiers, version numbers).",
+  "author": {
+    "name": "Artem Kichihin",
+    "url": "https://github.com/Gingerman960"
+  },
+  "homepage": "https://github.com/Gingerman960/caveman-commit",
+  "repository": "https://github.com/Gingerman960/caveman-commit",
+  "keywords": ["git", "commit", "skill", "caveman", "fun"],
+  "license": "MIT"
+}
