@@ -3,11 +3,10 @@
 A [Claude Code](https://claude.com/claude-code) plugin that writes git commit messages in caveman speak — while keeping file paths, identifiers, and version numbers real so `git log` and `git blame` still work.
 
 ```
-move rocks: rename skill to caveman-commit
+smash bad bug in parseAuthToken
 
-old rock pile called commit-message, name not match folder.
-me move pile to .claude/skills/caveman-commit/. me also fix
-name on top of skill.md cave painting so spirit find it right.
+token painting eat empty grunt and explode. me add check first.
+no more explode. fire rock calm now.
 ```
 
 ## Install
