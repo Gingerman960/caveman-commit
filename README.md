@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="caveman.svg" alt="A minimalist line-art caveman holding a club" width="180">
+</p>
+
 # caveman-commit
 
 A [Claude Code](https://claude.com/claude-code) plugin that writes git commit messages in caveman speak — while keeping file paths, identifiers, and version numbers real so `git log` and `git blame` still work.
